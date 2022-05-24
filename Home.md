@@ -1,0 +1,2 @@
+I surf
+🌊🌊Waves🌊🌊 🚫aren't🚫 the only thing I 🏄surf🏄. I 🏄‍♀️surf🏄‍♀️ the 🌬air🌬. I 🏄‍♂️surf 🏄 🚦roads🚦 🛣 lanes🛣 and 🌆alleys🌆. I 🏄surf🏄 💩dirt💩mud💩muck💩. I 😱drop in😱 on🏔mountainsides🏔. 👓I👓 🤙carve🤙 through 🌄valleys🌄. 👁I👁 💀rip👻 🌲🌲forrested trails🌲🌲. Pull 💨aerials💨 in the 🏜sand🏜. I 🏄‍♂️surf🏄‍♂️ the 🏖ocean🏖. I 🏄‍♀️surf🏄‍♀️ 🚂adventure🛴. 👀I👀 🏄🏄‍♂️🏄‍♀️surf🏄🏄‍♂️🏄‍♀️ it 😎🚙all🚙😎
